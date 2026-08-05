@@ -1,25 +1,6 @@
-body{
-    background-color: #000;
+input{
+  font-size:50px;
 }
-.numbers, .floats{
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    align-content: center;
-    width: 800px;
-    height: 800px;
-    gap: 1px;
-    margin: 0 auto;
-}
-
-.number, .float{
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    width: 75px;
-    height: 75px;
-    border: 1 px solid black;
-    box-sizing: border-box;
-    background: gold;
-    font-size: 24px;
+button{
+  font-size:50px;
 }
